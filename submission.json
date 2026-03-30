@@ -1,0 +1,8 @@
+{
+  "prompt": "A Japanese Edo-period woodblock print in the style of Katsushika Hokusai depicting a vast mountainous landscape with a dramatic bowl-shaped valley. A lone small traveler in traditional robes descends a winding zigzag path from a high mountain ridge down toward the deepest point of the valley far below. The path switchbacks sharply many times as it descends. Several smaller valleys and depressions are visible in the surrounding peaks. Flat areas of unmodulated color with visible woodgrain texture throughout. Strong black sumi ink outlines on all forms. Limited palette of indigo blue, ochre yellow, pale grey, soft pink, and white. Stylized bands of mist float between mountain layers. Compositional diagonal from upper left to lower right following the descent. Flattened spatial perspective with no Western vanishing point. Layered atmospheric planes separating foreground, middle ground, and background mountains. Tiny stylized pine trees dot the mountainside. The sky is a flat wash of pale color. Traditional ukiyo-e woodblock print, nishiki-e technique.",
+  "model": "Flux Pro 1.1",
+  "concept": "gradient descent",
+  "tradition_name": "Japanese Edo-period woodblock print (ukiyo-e)",
+  "tradition_period": "1760s–1849 (Katsushika Hokusai era)",
+  "tradition_approach": "Flat unmodulated color, strong sumi ink outlines, visible woodgrain texture, indigo-ochre limited palette, compositional diagonals, flattened non-perspectival space, layered atmospheric planes with mist bands."
+}
